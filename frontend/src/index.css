@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 250 33% 98%;
+    --foreground: 250 31% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 250 31% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 250 31% 11%;
+
+    --primary: 251 46% 49%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 252 30% 95%;
+    --secondary-foreground: 251 40% 30%;
+
+    --muted: 252 22% 94%;
+    --muted-foreground: 252 14% 39%;
+
+    --accent: 160 36% 93%;
+    --accent-foreground: 161 52% 22%;
+
+    --destructive: 347 52% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 252 24% 89%;
+    --input: 252 20% 84%;
+    --ring: 251 46% 49%;
+
+    --radius: 0.625rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-sans text-[14.5px] leading-relaxed text-aurora-ink min-h-screen overflow-x-hidden;
+    background-color: #f7f6fb;
+    background-image:
+      radial-gradient(ellipse 65% 45% at 0% 0%, rgba(226, 218, 248, 0.55) 0%, transparent 70%),
+      radial-gradient(ellipse 55% 40% at 100% 0%, rgba(214, 240, 229, 0.42) 0%, transparent 65%);
+    background-attachment: fixed;
+  }
+}
+
+@layer components {
+  /* Primary structured SaaS surface (subtle border, realistic shadow) */
+  .glass-panel {
+    @apply bg-white border border-[#E4DFEF] rounded-xl;
+    box-shadow:
+      0 1px 2px rgba(23, 20, 38, 0.04),
+      0 8px 24px -16px rgba(78, 62, 138, 0.12);
+  }
+
+  /* Secondary translucent surface used selectively */
+  .glass-card {
+    @apply bg-white/95 border border-[#E4DFEF] rounded-xl transition-colors duration-150;
+    box-shadow: 0 1px 2px rgba(23, 20, 38, 0.03);
+  }
+
+  .glass-card-hover {
+    @apply glass-card hover:border-[#CBC0E4] hover:bg-white;
+  }
+
+  .glass-pill {
+    @apply bg-white/90 border border-[#DFD8EC] rounded-full;
+    box-shadow: 0 1px 2px rgba(23, 20, 38, 0.04);
+  }
+
+  .glass-subtle {
+    @apply bg-[#F7F5FC] border border-[#E7E2F2] rounded-lg;
+  }
+
+  .aurora-focus {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-aurora-violet/35 focus-visible:ring-offset-1 focus-visible:ring-offset-white;
+  }
+
+  .aurora-gradient-text {
+    color: #5340aa;
+  }
+
+  /* Restrained, authoritative SaaS primary action button */
+  .aurora-btn-primary {
+    background-color: #5643ad;
+    box-shadow: 0 1px 2px rgba(23, 20, 38, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+    @apply text-white transition-colors duration-150 hover:bg-[#493898] active:bg-[#403087];
+  }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(93, 76, 174, 0.18);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(93, 76, 174, 0.3);
+}
