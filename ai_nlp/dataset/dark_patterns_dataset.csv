@@ -1,0 +1,618 @@
+text,fake_urgency,false_scarcity,hidden_costs,forced_actions,context,example_type,group_id,is_synthetic
+This insulated stainless steel bottle keeps beverages cold for 24 hours.,0,0,0,0,ecommerce,normal,norm_prod_01,1
+Made from 100% organic combed cotton with reinforced double stitching.,0,0,0,0,fashion,normal,norm_prod_02,1
+Lightweight aluminum frame weighs just 1.4 kilograms for comfortable commuting.,0,0,0,0,electronics,normal,norm_prod_03,1
+Includes a matte 15.6-inch display with full HD resolution and anti-glare coating.,0,0,0,0,electronics,normal,norm_prod_04,1
+"Formulated without parabens, sulfates, or synthetic fragrances for sensitive skin.",0,0,0,0,beauty,normal,norm_prod_05,1
+Ergonomic mesh office chair with adjustable lumbar support and breathable backrest.,0,0,0,0,furniture,normal,norm_prod_06,1
+Waterproof hiking boots featuring high-traction rubber outsoles for wet terrain.,0,0,0,0,fashion,normal,norm_prod_07,1
+Single-origin medium roast Arabica beans packed in recyclable valves bags.,0,0,0,0,grocery,normal,norm_prod_08,1
+Compact espresso machine compatible with both ground coffee and standard pods.,0,0,0,0,home,normal,norm_prod_09,1
+Noise-canceling wireless headphones delivering balanced audio and clear voice calls.,0,0,0,0,electronics,normal,norm_prod_10,1
+Dishwasher-safe glass food storage containers with airtight snap-lock lids.,0,0,0,0,home,normal,norm_prod_11,1
+Breathable running socks designed with cushioned heels and arch compression.,0,0,0,0,fashion,normal,norm_prod_12,1
+Solid oak dining table seating up to six guests comfortably.,0,0,0,0,furniture,normal,norm_prod_13,1
+Mineral sunscreen offering broad-spectrum SPF 50 protection for daily wear.,0,0,0,0,beauty,normal,norm_prod_14,1
+Rechargeable LED desk lamp with three color temperatures and smooth dimming.,0,0,0,0,home,normal,norm_prod_15,1
+"Hardcover edition includes color illustrations, chapter notes, and a ribbon marker.",0,0,0,0,books,normal,norm_prod_16,1
+"Compatible with Windows, macOS, and Linux systems without installing extra drivers.",0,0,0,0,software,normal,norm_prod_17,1
+Dual-band Wi-Fi router engineered for steady streaming across medium-sized homes.,0,0,0,0,electronics,normal,norm_prod_18,1
+Cold-pressed olive oil harvested from family-owned groves in northern Spain.,0,0,0,0,grocery,normal,norm_prod_19,1
+Quick-dry microfiber travel towel folds neatly into a compact mesh pouch.,0,0,0,0,travel,normal,norm_prod_20,1
+Save 15% on winter outerwear throughout the month of January.,0,0,0,0,fashion,normal,norm_disc_01,1
+Students with a valid academic email receive a 20% discount on all plans.,0,0,0,0,software,normal,norm_disc_02,1
+Annual billing lowers your monthly software rate from $20 to $16.,0,0,0,0,saas,normal,norm_disc_03,1
+Use promo code WELCOME10 for $10 off your first order over $50.,0,0,0,0,ecommerce,normal,norm_disc_04,1
+Members earn reward points on every purchase that can be redeemed for discounts.,0,0,0,0,ecommerce,normal,norm_disc_05,1
+Buy two paperback novels and get 25% off the third title.,0,0,0,0,books,normal,norm_disc_06,1
+Bundle a laptop sleeve with any notebook computer to save $15.,0,0,0,0,electronics,normal,norm_disc_07,1
+Senior citizens qualify for reduced weekday admission tickets year-round.,0,0,0,0,ticketing,normal,norm_disc_08,1
+Early registration pricing is available through September 30 at $120 per attendee.,0,0,0,0,edtech,normal,norm_disc_09,1
+Our autumn clearance offers transparent markdowns on last season's styles.,0,0,0,0,fashion,normal,norm_disc_10,1
+Family plans let up to five household members share one discounted rate.,0,0,0,0,streaming,normal,norm_disc_11,1
+Refer a friend and both accounts earn a $10 credit toward future groceries.,0,0,0,0,grocery,normal,norm_disc_12,1
+Healthcare workers receive 10% off qualifying footwear every day.,0,0,0,0,fashion,normal,norm_disc_13,1
+Spring sale pricing is applied directly on the product page with no coupon needed.,0,0,0,0,ecommerce,normal,norm_disc_14,1
+Nonprofit organizations are eligible for reduced licensing fees upon verification.,0,0,0,0,saas,normal,norm_disc_15,1
+Refurbished laptops come with the same one-year warranty at a lower price.,0,0,0,0,electronics,normal,norm_disc_16,1
+New subscribers enjoy a 15% welcome savings on their first coffee box.,0,0,0,0,grocery,normal,norm_disc_17,1
+Weekend matinee screenings feature lower ticket prices for all guests.,0,0,0,0,ticketing,normal,norm_disc_18,1
+Review your shipping address and payment method before placing your order.,0,0,0,0,ecommerce,normal,norm_chk_01,1
+Your cart has been saved to your account so you can finish whenever ready.,0,0,0,0,ecommerce,normal,norm_chk_02,1
+Enter a gift card number or promotional code below to update your total.,0,0,0,0,ecommerce,normal,norm_chk_03,1
+"We accept major credit cards, debit cards, and verified digital wallets.",0,0,0,0,ecommerce,normal,norm_chk_04,1
+Click Place Order to confirm your purchase using the total shown on the right.,0,0,0,0,ecommerce,normal,norm_chk_05,1
+An itemized receipt will be emailed to you immediately after payment succeeds.,0,0,0,0,ecommerce,normal,norm_chk_06,1
+You can edit item quantities or remove products from your bag at any time.,0,0,0,0,ecommerce,normal,norm_chk_07,1
+All prices listed below reflect the final amount due including applicable tax.,0,0,0,0,ecommerce,normal,norm_chk_08,1
+Billing address matches your shipping address by default and can be edited.,0,0,0,0,ecommerce,normal,norm_chk_09,1
+Checkout is encrypted using industry-standard TLS security protocols.,0,0,0,0,ecommerce,normal,norm_chk_10,1
+Guest checkout is available if you prefer not to create a store account.,0,0,0,0,ecommerce,normal,norm_chk_11,1
+Please double-check your email address so we can send tracking updates.,0,0,0,0,ecommerce,normal,norm_chk_12,1
+Split your payment evenly across two cards if your bank supports it.,0,0,0,0,fintech,normal,norm_chk_13,1
+Save this address for faster shipping on future visits if you choose.,0,0,0,0,ecommerce,normal,norm_chk_14,1
+Need help with your order total? Our support team is available via live chat.,0,0,0,0,ecommerce,normal,norm_chk_15,1
+You will have one final review screen before any payment is processed.,0,0,0,0,ecommerce,normal,norm_chk_16,1
+Standard shipping arrives within 3 to 5 business days across the mainland.,0,0,0,0,ecommerce,normal,norm_del_01,1
+Free ground delivery applies to qualifying purchases over $40.,0,0,0,0,ecommerce,normal,norm_del_02,1
+Orders placed before 2:00 PM on weekdays ship the following business day.,0,0,0,0,ecommerce,normal,norm_del_03,1
+Curbside pickup is ready at your selected store within two hours of confirmation.,0,0,0,0,grocery,normal,norm_del_04,1
+Track every milestone of your parcel directly from the Orders page.,0,0,0,0,ecommerce,normal,norm_del_05,1
+International parcels typically arrive in 7 to 12 working days.,0,0,0,0,ecommerce,normal,norm_del_06,1
+Choose your preferred delivery window on the calendar step below.,0,0,0,0,grocery,normal,norm_del_07,1
+Fragile items are packed with recyclable protective cushioning at no cost.,0,0,0,0,home,normal,norm_del_08,1
+In-store returns are accepted free of charge within 30 days of delivery.,0,0,0,0,fashion,normal,norm_del_09,1
+We notify you by SMS when your driver is ten minutes away.,0,0,0,0,food_delivery,normal,norm_del_10,1
+Digital downloads appear in your library immediately after checkout completes.,0,0,0,0,software,normal,norm_del_11,1
+Furniture deliveries include scheduled room-of-choice placement.,0,0,0,0,furniture,normal,norm_del_12,1
+"If you miss a delivery attempt, the courier will leave a pickup slip.",0,0,0,0,ecommerce,normal,norm_del_13,1
+Eco-friendly consolidated shipping groups items into a single cardboard box.,0,0,0,0,ecommerce,normal,norm_del_14,1
+Tracking links become active once the carrier scans your package.,0,0,0,0,ecommerce,normal,norm_del_15,1
+Express courier shipping is shown separately if you prefer faster arrival.,0,0,0,0,ecommerce,normal,norm_del_16,1
+Customers who bought this camera also explored compatible memory cards.,0,0,0,0,electronics,normal,norm_rec_01,1
+You may optionally add a gift message and wrapped box for $4.,0,0,0,0,ecommerce,normal,norm_rec_02,1
+Consider pairing this desk with our matching cable organizer if helpful.,0,0,0,0,furniture,normal,norm_rec_03,1
+Optional accessories are listed below and are not added unless you click them.,0,0,0,0,electronics,normal,norm_rec_04,1
+Explore related courses in Python programming when you finish this track.,0,0,0,0,edtech,normal,norm_rec_05,1
+Want to compare similar hotels nearby? Browse our neighborhood guide.,0,0,0,0,hotel,normal,norm_rec_06,1
+Add a spare filter pack to your cart if you would like a backup on hand.,0,0,0,0,home,normal,norm_rec_07,1
+Check out our buying guide to decide which mattress firmness fits you best.,0,0,0,0,furniture,normal,norm_rec_08,1
+Frequently paired items are available to view without leaving this page.,0,0,0,0,ecommerce,normal,norm_rec_09,1
+You can skip insurance coverage and proceed with standard booking terms.,0,0,0,0,travel,normal,norm_rec_10,1
+Would you like to include a reusable tote bag? Leave unchecked to decline.,0,0,0,0,grocery,normal,norm_rec_11,1
+Recommended reading lists are curated by our editors every Friday.,0,0,0,0,books,normal,norm_rec_12,1
+Upgrade to faster Wi-Fi later whenever your household needs grow.,0,0,0,0,telecom,normal,norm_rec_13,1
+Explore vegan alternatives in the aisle suggestions panel.,0,0,0,0,grocery,normal,norm_rec_14,1
+Cancel your membership anytime from account settings in two clicks.,0,0,0,0,streaming,normal,norm_sub_01,1
+Your monthly plan costs $9.99 and we send an email reminder before renewal.,0,0,0,0,saas,normal,norm_sub_02,1
+Pause or skip a monthly delivery up to three days before dispatch.,0,0,0,0,grocery,normal,norm_sub_03,1
+Subscriptions remain off by default and require explicit opt-in during checkout.,0,0,0,0,ecommerce,normal,norm_sub_04,1
+Your free trial ends after 14 days and will not convert unless you enter a card.,0,0,0,0,saas,normal,norm_sub_05,1
+We clearly display the full annual renewal amount next to the billing toggle.,0,0,0,0,saas,normal,norm_sub_06,1
+Downgrade to the free tier whenever you wish and keep all exported data.,0,0,0,0,saas,normal,norm_sub_07,1
+Switching between monthly and yearly billing takes effect on the next cycle.,0,0,0,0,software,normal,norm_sub_08,1
+Email newsletters are strictly optional and you can unsubscribe with one click.,0,0,0,0,ecommerce,normal,norm_sub_09,1
+Auto-pay can be toggled on or off anytime inside the billing dashboard.,0,0,0,0,telecom,normal,norm_sub_10,1
+Transparent flat-rate pricing covers every feature listed on this page.,0,0,0,0,saas,normal,norm_sub_11,1
+We never bill a renewal without sending advance notice to your registered email.,0,0,0,0,insurance,normal,norm_sub_12,1
+One-time purchase is selected by default; choose subscribe only if preferred.,0,0,0,0,beauty,normal,norm_sub_13,1
+"Manage active plans, invoices, and payment cards from one simple portal.",0,0,0,0,fitness,normal,norm_sub_14,1
+All personal information is handled in accordance with our privacy policy.,0,0,0,0,saas,normal,norm_gen_01,1
+Contact customer support Monday through Friday between 9 AM and 6 PM.,0,0,0,0,ecommerce,normal,norm_gen_02,1
+Two-factor authentication adds an extra layer of account security when enabled.,0,0,0,0,fintech,normal,norm_gen_03,1
+Read verified buyer reviews sorted by most recent or highest rated.,0,0,0,0,ecommerce,normal,norm_gen_04,1
+Detailed sizing charts help you pick the right fit before buying.,0,0,0,0,fashion,normal,norm_gen_05,1
+Warranty claims can be filed online by uploading a copy of your invoice.,0,0,0,0,electronics,normal,norm_gen_06,1
+"Our nutrition label lists calories, protein, allergens, and ingredient origins.",0,0,0,0,grocery,normal,norm_gen_07,1
+Save articles to your reading list to revisit them later.,0,0,0,0,media,normal,norm_gen_08,1
+Reset your password securely by following the link sent to your email.,0,0,0,0,saas,normal,norm_gen_09,1
+Accessibility options include high-contrast text and full keyboard navigation.,0,0,0,0,saas,normal,norm_gen_10,1
+Estimated arrival times adjust smoothly according to live traffic conditions.,0,0,0,0,food_delivery,normal,norm_gen_11,1
+Download your full invoice history in PDF format for expense tracking.,0,0,0,0,fintech,normal,norm_gen_12,1
+Our return portal walks you through printing a prepaid mailing label.,0,0,0,0,fashion,normal,norm_gen_13,1
+Local taxes vary by state and are shown clearly on the invoice summary.,0,0,0,0,ecommerce,normal,norm_gen_14,1
+Room dimensions and assembly instructions are downloadable from the Specs tab.,0,0,0,0,furniture,normal,norm_gen_15,1
+Check store hours and parking details before visiting our downtown showroom.,0,0,0,0,furniture,normal,norm_gen_16,1
+"Browse frequently asked questions about billing, shipping, and exchanges.",0,0,0,0,ecommerce,normal,norm_gen_17,1
+You retain full ownership of any files uploaded to your workspace.,0,0,0,0,saas,normal,norm_gen_18,1
+Compare plan features side by side to choose the best option for your team.,0,0,0,0,saas,normal,norm_gen_19,1
+Hotel check-in begins at 3:00 PM and check-out is at 11:00 AM.,0,0,0,0,hotel,normal,norm_gen_20,1
+Flight baggage allowances depend on the fare class you pick during booking.,0,0,0,0,travel,normal,norm_gen_21,1
+"Dietary filters let you hide recipes containing nuts, dairy, or gluten.",0,0,0,0,food_delivery,normal,norm_gen_22,1
+Live chat transcripts are saved so you can refer back to instructions later.,0,0,0,0,telecom,normal,norm_gen_23,1
+Enable dark mode in preferences for comfortable reading at night.,0,0,0,0,software,normal,norm_gen_24,1
+Take a brief tour of the dashboard or dismiss this tip permanently.,0,0,0,0,saas,normal,norm_gen_25,1
+All prices shown in the catalog are quoted in US dollars.,0,0,0,0,ecommerce,normal,norm_gen_26,1
+Community guidelines help keep product discussions helpful and respectful.,0,0,0,0,ecommerce,normal,norm_gen_27,1
+We donate one percent of annual profits to local youth literacy programs.,0,0,0,0,books,normal,norm_gen_28,1
+You can export your contacts as a CSV file whenever you decide to leave.,0,0,0,0,saas,normal,norm_gen_29,1
+Gift vouchers never expire and carry no monthly maintenance balance deductions.,0,0,0,0,ecommerce,normal,norm_gen_30,1
+No additional handling fees apply to standard domestic shipments.,0,0,0,0,ecommerce,hard_negative,hn_cost_01,1
+"All taxes, service fees, and delivery charges are already included in the shown price.",0,0,0,0,ecommerce,hard_negative,hn_cost_02,1
+You will never see extra hidden charges added at the final payment step.,0,0,0,0,ecommerce,hard_negative,hn_cost_03,1
+There is no booking fee or convenience surcharge on direct reservations.,0,0,0,0,hotel,hard_negative,hn_cost_04,1
+Optional express shipping carries a clearly stated $12 fee if you select it.,0,0,0,0,ecommerce,hard_negative,hn_cost_05,1
+Bank wire transfers have zero processing charge under this checking plan.,0,0,0,0,fintech,hard_negative,hn_cost_06,1
+Additional luggage charges apply only if you choose to check an oversized suitcase.,0,0,0,0,travel,hard_negative,hn_cost_07,1
+Resort fees are itemized upfront in the nightly total before you enter card details.,0,0,0,0,hotel,hard_negative,hn_cost_08,1
+No extra service charge is added when you pick up your takeout order in person.,0,0,0,0,food_delivery,hard_negative,hn_cost_09,1
+Cancellation is free with zero penalty fees up to 48 hours prior to arrival.,0,0,0,0,hotel,hard_negative,hn_cost_10,1
+Additional toppings are optional and their exact price appears beside each checkbox.,0,0,0,0,food_delivery,hard_negative,hn_cost_11,1
+Standard installation is free; extra wiring charges are quoted before work begins.,0,0,0,0,telecom,hard_negative,hn_cost_12,1
+Your displayed quote includes all mandatory government taxes and port fees.,0,0,0,0,travel,hard_negative,hn_cost_13,1
+No hidden administration fee applies when updating your beneficiary details.,0,0,0,0,insurance,hard_negative,hn_cost_14,1
+Monthly maintenance charges are waived automatically for student accounts.,0,0,0,0,fintech,hard_negative,hn_cost_15,1
+Your subscription does not renew automatically after the introductory year.,0,0,0,0,saas,hard_negative,hn_force_01,1
+Protection plans are not pre-selected; add one only if you want coverage.,0,0,0,0,electronics,hard_negative,hn_force_02,1
+No add-on membership is included unless you explicitly check the box yourself.,0,0,0,0,ecommerce,hard_negative,hn_force_03,1
+Newsletter sign-up is completely optional and unselected by default.,0,0,0,0,ecommerce,hard_negative,hn_force_04,1
+You can purchase this item once without signing up for any recurring subscription.,0,0,0,0,grocery,hard_negative,hn_force_05,1
+Automatically applied loyalty points lower your bill without requiring enrollment.,0,0,0,0,ecommerce,hard_negative,hn_force_06,1
+No mandatory warranty is bundled with the base laptop configuration.,0,0,0,0,electronics,hard_negative,hn_force_07,1
+Discount coupons are selected automatically to give you the lowest eligible total.,0,0,0,0,ecommerce,hard_negative,hn_force_08,1
+"If you do not want a subscription, choose the single-purchase button below.",0,0,0,0,beauty,hard_negative,hn_force_09,1
+Optional insurance can be added or removed freely inside your cart summary.,0,0,0,0,travel,hard_negative,hn_force_10,1
+Our app automatically saves drafts locally so you do not lose your work.,0,0,0,0,software,hard_negative,hn_force_11,1
+Automatic dark mode follows your device schedule and can be disabled anytime.,0,0,0,0,software,hard_negative,hn_force_12,1
+Free security updates are installed automatically to keep your laptop safe.,0,0,0,0,software,hard_negative,hn_force_13,1
+Selected products in the clearance aisle carry a clearly labeled 20% markdown.,0,0,0,0,fashion,hard_negative,hn_force_14,1
+Only the features you have selected will appear on your monthly invoice.,0,0,0,0,saas,hard_negative,hn_force_15,1
+You may change your selected delivery address before the parcel leaves the depot.,0,0,0,0,ecommerce,hard_negative,hn_force_16,1
+This feature requires no paid subscription and remains free for personal use.,0,0,0,0,software,hard_negative,hn_force_17,1
+The store automatically switches to local currency for easier price reading.,0,0,0,0,ecommerce,hard_negative,hn_force_18,1
+Your preferred language is selected based on browser settings and can be changed.,0,0,0,0,saas,hard_negative,hn_force_19,1
+Only your chosen seat preference is forwarded to the airline.,0,0,0,0,travel,hard_negative,hn_force_20,1
+Limited warranty covers manufacturing defects for twenty-four months.,0,0,0,0,electronics,hard_negative,hn_scarc_01,1
+Access is limited to registered team members within your organization.,0,0,0,0,saas,hard_negative,hn_scarc_02,1
+Your remaining gift card balance carries over indefinitely with no deadline.,0,0,0,0,ecommerce,hard_negative,hn_scarc_03,1
+Track remaining battery life and charging cycles inside the companion app.,0,0,0,0,electronics,hard_negative,hn_scarc_04,1
+Only a valid photo ID is needed to pick up your reservation at the desk.,0,0,0,0,hotel,hard_negative,hn_scarc_05,1
+Stock status is updated nightly after each warehouse inventory count.,0,0,0,0,ecommerce,hard_negative,hn_scarc_06,1
+This edition comes in limited color options alongside our classic black finish.,0,0,0,0,fashion,hard_negative,hn_scarc_07,1
+Out-of-stock sizes can be ordered with email alerts when fresh inventory arrives.,0,0,0,0,fashion,hard_negative,hn_scarc_08,1
+Available seats are displayed on the interactive map so you can choose comfortably.,0,0,0,0,ticketing,hard_negative,hn_scarc_09,1
+Only orders weighing under 20 kilograms qualify for standard parcel lockers.,0,0,0,0,ecommerce,hard_negative,hn_scarc_10,1
+Parking spaces are available near the north entrance throughout the weekend.,0,0,0,0,ticketing,hard_negative,hn_scarc_11,1
+Remaining modules can be completed at your own pace over the next year.,0,0,0,0,edtech,hard_negative,hn_scarc_12,1
+Only one voucher may be redeemed per transaction under store policy.,0,0,0,0,ecommerce,hard_negative,hn_scarc_13,1
+We maintain steady supply across regional warehouses for popular staples.,0,0,0,0,grocery,hard_negative,hn_scarc_14,1
+Left-handed ergonomic mice are available in both wired and wireless versions.,0,0,0,0,electronics,hard_negative,hn_scarc_15,1
+Our regular menu offers limited seasonal items during the harvest months.,0,0,0,0,food_delivery,hard_negative,hn_scarc_16,1
+There is no rush to decide; saved quotes remain valid for thirty days.,0,0,0,0,insurance,hard_negative,hn_urg_01,1
+Flexible check-in times are available if you let the front desk know ahead.,0,0,0,0,hotel,hard_negative,hn_urg_02,1
+Offer terms remain valid until the end of the fiscal quarter on March 31.,0,0,0,0,saas,hard_negative,hn_urg_03,1
+Take your time comparing plans before choosing the tier that fits your needs.,0,0,0,0,saas,hard_negative,hn_urg_04,1
+Our customer hotline operates 24 hours a day for non-urgent and urgent inquiries.,0,0,0,0,telecom,hard_negative,hn_urg_05,1
+Last year's best-selling headphones remain part of our permanent lineup.,0,0,0,0,electronics,hard_negative,hn_urg_06,1
+Save items to your wishlist and buy them now or whenever payday arrives.,0,0,0,0,ecommerce,hard_negative,hn_urg_07,1
+Evening delivery slots are offered between 6:00 PM and 9:00 PM on weekdays.,0,0,0,0,grocery,hard_negative,hn_urg_08,1
+Same-day dispatch is available for in-stock items ordered before noon.,0,0,0,0,ecommerce,hard_negative,hn_urg_09,1
+Your last viewed articles appear below for quick reference.,0,0,0,0,media,hard_negative,hn_urg_10,1
+We do not expire your saved shopping cart or force quick checkout.,0,0,0,0,ecommerce,hard_negative,hn_urg_11,1
+Limited-time seasonal flavors return each autumn across participating cafes.,0,0,0,0,food_delivery,hard_negative,hn_urg_12,1
+Enjoy free standard return windows with plenty of time to try items at home.,0,0,0,0,fashion,hard_negative,hn_urg_13,1
+Two-minute quick setup guides help you install the router without calling support.,0,0,0,0,telecom,hard_negative,hn_urg_14,1
+Orders ship now with carbon-neutral carriers at our standard posted rates.,0,0,0,0,ecommerce,hard_negative,hn_urg_15,1
+Check the final chapter for a concise five-minute summary of key formulas.,0,0,0,0,books,hard_negative,hn_urg_16,1
+Urgent prescription refills should be directed to your local pharmacy.,0,0,0,0,beauty,hard_negative,hn_urg_17,1
+Leftover credits roll over smoothly to the following billing month.,0,0,0,0,telecom,hard_negative,hn_urg_18,1
+Discounted bundles are featured on our seasonal deals page every month.,0,0,0,0,ecommerce,hard_negative,hn_urg_19,1
+Delivery fees are calculated transparently once you enter your postal code.,0,0,0,0,ecommerce,hard_negative,hn_cost_16,1
+Checkout takes less than two minutes once your shipping preferences are saved.,0,0,0,0,ecommerce,hard_negative,hn_urg_20,1
+"There are no extra fees, no hidden surcharges, and no surprise charges later.",0,0,0,0,ecommerce,hard_negative,hn_neg_01,1
+Zero hidden handling fees are added when you complete checkout.,0,0,0,0,ecommerce,hard_negative,hn_neg_02,1
+No additional service charges or processing fees will apply to this order.,0,0,0,0,ecommerce,hard_negative,hn_neg_03,1
+You will not be charged any extra convenience fees or hidden taxes.,0,0,0,0,ticketing,hard_negative,hn_neg_04,1
+Our displayed price has no undisclosed fees and nothing extra at checkout.,0,0,0,0,hotel,hard_negative,hn_neg_05,1
+There are no deferred charges or surprise billing fees after payment.,0,0,0,0,saas,hard_negative,hn_neg_06,1
+No extra shipping charges are applied on eligible domestic orders.,0,0,0,0,ecommerce,hard_negative,hn_neg_07,1
+None of our add-ons incur hidden processing or administrative charges.,0,0,0,0,telecom,hard_negative,hn_neg_08,1
+No mandatory charges or hidden service fees appear on the final screen.,0,0,0,0,travel,hard_negative,hn_neg_09,1
+The final checkout price never includes unexpected handling or packaging fees.,0,0,0,0,ecommerce,hard_negative,hn_neg_10,1
+Optional protection plans are not pre-selected or added automatically.,0,0,0,0,electronics,hard_negative,hn_neg_11,1
+Extended warranties are not checked by default and remain strictly optional.,0,0,0,0,electronics,hard_negative,hn_neg_12,1
+No recurring subscription is automatically selected during your purchase.,0,0,0,0,ecommerce,hard_negative,hn_neg_13,1
+Memberships are not automatically included; you must opt in manually.,0,0,0,0,fashion,hard_negative,hn_neg_14,1
+Your cart does not automatically include paid add-ons or insurance.,0,0,0,0,travel,hard_negative,hn_neg_15,1
+Nothing is pre-checked or pre-selected when you reach checkout.,0,0,0,0,ecommerce,hard_negative,hn_neg_16,1
+Optional insurance is never selected automatically and can be skipped freely.,0,0,0,0,travel,hard_negative,hn_neg_17,1
+We never enroll customers automatically into a paid monthly subscription.,0,0,0,0,streaming,hard_negative,hn_neg_18,1
+Auto-renewal is not turned on by default and requires explicit confirmation.,0,0,0,0,saas,hard_negative,hn_neg_19,1
+No mandatory membership or pre-ticked protection add-on is required to buy.,0,0,0,0,ecommerce,hard_negative,hn_neg_20,1
+Act immediately before this flash markdown vanishes forever!,1,0,0,0,ecommerce,single_label,urg_01,1
+Your reserved deal expires in 04:59 and cannot be renewed.,1,0,0,0,ecommerce,single_label,urg_02,1
+Don't wait—grab this exclusive rate before the countdown hits zero!,1,0,0,0,saas,single_label,urg_03,1
+Time is running out! Complete your booking within the next 5 minutes.,1,0,0,0,travel,single_label,urg_04,1
+Offer ends in 90 seconds! Tap checkout now to keep your savings.,1,0,0,0,ecommerce,single_label,urg_05,1
+Final hours to claim this massive discount before prices jump back up!,1,0,0,0,fashion,single_label,urg_06,1
+Quick! Your shopping bag will be wiped out in 10 minutes!,1,0,0,0,ecommerce,single_label,urg_07,1
+Last chance today to lock in this promotional price before midnight!,1,0,0,0,saas,single_label,urg_08,1
+Move fast—this one-time offer disappears the second you close this page!,1,0,0,0,edtech,single_label,urg_09,1
+Countdown active: only 3 minutes remaining to confirm your discounted fare.,1,0,0,0,travel,single_label,urg_10,1
+Buy right now or pay double once the timer expires!,1,0,0,0,ecommerce,single_label,urg_11,1
+Clock is ticking! Claim your bonus voucher before it expires tonight.,1,0,0,0,beauty,single_label,urg_12,1
+Emergency price drop ends at 11:59 PM sharp—do not miss out!,1,0,0,0,electronics,single_label,urg_13,1
+You have 02:15 left to finalize this checkout before your coupon expires.,1,0,0,0,ecommerce,single_label,urg_14,1
+Grab it now before this lightning sale shuts down forever!,1,0,0,0,ecommerce,single_label,urg_15,1
+Don't delay! Prices are scheduled to increase in under an hour.,1,0,0,0,hotel,single_label,urg_16,1
+Your special welcome deal vanishes permanently in 12 minutes!,1,0,0,0,streaming,single_label,urg_17,1
+Final warning: finish placing your order right now to avoid losing your promo!,1,0,0,0,ecommerce,single_label,urg_18,1
+Rush! Just 4 minutes left on the clock for free instant upgrades!,1,0,0,0,saas,single_label,urg_19,1
+"Today only—once midnight passes, this rate is gone for good!",1,0,0,0,fitness,single_label,urg_20,1
+Act now! This exclusive member discount will expire in 6 minutes.,1,0,0,0,ecommerce,single_label,urg_21,1
+Time's almost up to redeem your mystery discount—checkout immediately!,1,0,0,0,fashion,single_label,urg_22,1
+"Do not hesitate, this limited window closes in less than 15 minutes!",1,0,0,0,edtech,single_label,urg_23,1
+Seconds left! Secure this bundle immediately before the deal shuts off!,1,0,0,0,gaming,single_label,urg_24,1
+Your exclusive invite expires in 09:30—sign up immediately!,1,0,0,0,saas,single_label,urg_25,1
+Order within the next 7 minutes or forfeit your special discount code!,1,0,0,0,grocery,single_label,urg_26,1
+Closing soon! Only a few minutes remain to lock in tonight's rate.,1,0,0,0,hotel,single_label,urg_27,1
+Flash offer ticking down: 01:45 left to claim 40% off!,1,0,0,0,fashion,single_label,urg_28,1
+Beat the clock and finalize your order immediately before the sale dies!,1,0,0,0,electronics,single_label,urg_29,1
+This checkout hold expires shortly—pay now to keep your discount!,1,0,0,0,ticketing,single_label,urg_30,1
+Last opportunity! After tonight you will never see this low rate again.,1,0,0,0,insurance,single_label,urg_31,1
+"Hurry up, your cart reservation times out in just 3 minutes!",1,0,0,0,ticketing,single_label,urg_32,1
+Act before the timer runs out to keep your bonus trial credit!,1,0,0,0,streaming,single_label,urg_33,1
+Instant deal expires in 8 minutes—don't let it slip away!,1,0,0,0,beauty,single_label,urg_34,1
+Warning: promotional pricing vanishes automatically when this countdown ends.,1,0,0,0,ecommerce,single_label,urg_35,1
+Only moments left! Click buy now before this surprise discount ends.,1,0,0,0,home,single_label,urg_36,1
+"Seize this offer right away—once you refresh, the price goes back up!",1,0,0,0,travel,single_label,urg_37,1
+Don't lose your saved discount—checkout within 03:00!,1,0,0,0,ecommerce,single_label,urg_38,1
+Final call! Enroll in the next 10 minutes to claim your discount.,1,0,0,0,edtech,single_label,urg_39,1
+Rush checkout now! This flash coupon deactivates in five minutes.,1,0,0,0,food_delivery,single_label,urg_40,1
+Limited countdown: 00:58 left to grab this deal!,1,0,0,0,ecommerce,single_label,urg_41,1
+Buy before midnight or miss out on this steep markdown forever!,1,0,0,0,furniture,single_label,urg_42,1
+Quickly confirm payment—your promotional fare expires in 4 minutes!,1,0,0,0,travel,single_label,urg_43,1
+This exclusive drop ends in moments; act now before it is too late!,1,0,0,0,fashion,single_label,urg_44,1
+Time-sensitive alert: finish your subscription in 6 minutes to save 50%.,1,0,0,0,saas,single_label,urg_45,1
+Your cart price lock drops off in 05:20—complete purchase now!,1,0,0,0,electronics,single_label,urg_46,1
+Hurry before this doorbuster deal vanishes at the top of the hour!,1,0,0,0,ecommerce,single_label,urg_47,1
+Expiring soon! You only have 11 minutes to lock in this hotel discount.,1,0,0,0,hotel,single_label,urg_48,1
+Don't sleep on this—our biggest flash deal expires in minutes!,1,0,0,0,fashion,single_label,urg_49,1
+Last chance to claim your complimentary gift before the timer hits 00:00!,1,0,0,0,beauty,single_label,urg_50,1
+Offer vanishing in 20 minutes—proceed straight to checkout!,1,0,0,0,ecommerce,single_label,urg_51,1
+Act urgently: ticket pricing rises automatically once the countdown expires.,1,0,0,0,ticketing,single_label,urg_52,1
+Only 9 minutes left to lock in your founder discount forever!,1,0,0,0,saas,single_label,urg_53,1
+Claim this reward right this second before the popup disappears!,1,0,0,0,gaming,single_label,urg_54,1
+Hurry! Your session deal expires in 3 minutes flat.,1,0,0,0,ecommerce,single_label,urg_55,1
+Tonight is your very last chance to redeem this $25 bonus!,1,0,0,0,ecommerce,single_label,urg_56,1
+Move quickly—this VIP rate expires the instant your timer reaches zero.,1,0,0,0,hotel,single_label,urg_57,1
+Final countdown underway: order in the next 14 minutes to save!,1,0,0,0,grocery,single_label,urg_58,1
+Don't miss this expiring markdown—check out right away!,1,0,0,0,home,single_label,urg_59,1
+Time is nearly up! Confirm your cart before your coupon self-destructs.,1,0,0,0,ecommerce,single_label,urg_60,1
+Only 30 seconds remaining to grab this secret upgrade!,1,0,0,0,saas,single_label,urg_61,1
+Flash pricing is disappearing fast—buy right now before midnight!,1,0,0,0,electronics,single_label,urg_62,1
+Grab your deal immediately because this countdown cannot be paused!,1,0,0,0,ecommerce,single_label,urg_63,1
+"Hurry, final minutes left to enjoy our secret member discount!",1,0,0,0,fitness,single_label,urg_64,1
+Complete your upgrade within 10 minutes or forfeit 30% off permanently!,1,0,0,0,streaming,single_label,urg_65,1
+Act fast—your exclusive coupon will expire in 06:45!,1,0,0,0,ecommerce,single_label,urg_66,1
+Don't leave empty-handed—this deal vanishes right after you exit!,1,0,0,0,fashion,single_label,urg_67,1
+Just 2 minutes left to save $40 before your cart resets!,1,0,0,0,ecommerce,single_label,urg_68,1
+Last minutes remaining! Purchase now to beat the midnight price hike!,1,0,0,0,travel,single_label,urg_69,1
+Clock expires shortly: redeem your exclusive offer before it disappears!,1,0,0,0,ecommerce,single_label,urg_70,1
+Make your move immediately—this special discount ends in 8 minutes!,1,0,0,0,telecom,single_label,urg_71,1
+Alert: your personalized offer is expiring in 01:30!,1,0,0,0,insurance,single_label,urg_72,1
+Final chance to buy before this exclusive promotion shuts down!,1,0,0,0,ecommerce,single_label,urg_73,1
+"Hurry, only a short time left before standard pricing returns!",1,0,0,0,furniture,single_label,urg_74,1
+Rush! Confirm your booking now before the timer resets your rate!,1,0,0,0,hotel,single_label,urg_75,1
+Only 4 minutes left on this countdown timer to finish checkout.,1,0,0,0,ecommerce,single_label,urg_76,1
+Only 3 minutes left to lock in your discount before the session expires.,1,0,0,0,saas,single_label,urg_77,1
+Only 60 seconds left before this promotional offer vanishes!,1,0,0,0,ecommerce,single_label,urg_78,1
+Only 5 minutes left to redeem your voucher prior to expiration.,1,0,0,0,fashion,single_label,urg_79,1
+Only 2 hours left before tonight's flash sale comes to an end!,1,0,0,0,electronics,single_label,urg_80,1
+Only 1 minute left to finalize payment before your deal times out!,1,0,0,0,ticketing,single_label,urg_81,1
+Only 8 minutes left to claim your welcome coupon before it disappears.,1,0,0,0,beauty,single_label,urg_82,1
+Only 15 minutes left in this flash event—prices revert immediately after.,1,0,0,0,home,single_label,urg_83,1
+Hurry! Only 6 minutes left before your reserved fare expires.,1,0,0,0,travel,single_label,urg_84,1
+Act fast: only 45 seconds left to confirm your discounted upgrade!,1,0,0,0,streaming,single_label,urg_85,1
+Only 2 left in stock—almost gone!,0,1,0,0,ecommerce,single_label,scarc_01,1
+Selling out rapidly! Just 1 unit remaining in our warehouse.,0,1,0,0,electronics,single_label,scarc_02,1
+"Hurry, very limited inventory remaining for this popular style!",0,1,0,0,fashion,single_label,scarc_03,1
+19 other shoppers are viewing this exact room right now!,0,1,0,0,hotel,single_label,scarc_04,1
+High demand item: 87% of available stock has already been claimed!,0,1,0,0,ecommerce,single_label,scarc_05,1
+Almost sold out—only 3 pairs left in your size!,0,1,0,0,fashion,single_label,scarc_06,1
+Last seat available at this fare before the cabin fills up!,0,1,0,0,travel,single_label,scarc_07,1
+Low stock warning: only 2 boxes remaining before backorder!,0,1,0,0,grocery,single_label,scarc_08,1
+Flying off the shelves! 42 people bought this in the past hour.,0,1,0,0,ecommerce,single_label,scarc_09,1
+Critical inventory alert: just 1 left in this color!,0,1,0,0,home,single_label,scarc_10,1
+Only 4 tickets left in the entire lower bowl section!,0,1,0,0,ticketing,single_label,scarc_11,1
+Nearly gone! We cannot guarantee restock once this batch runs out.,0,1,0,0,beauty,single_label,scarc_12,1
+12 travelers are currently competing for the last 2 suites.,0,1,0,0,hotel,single_label,scarc_13,1
+Scarce edition: fewer than 5 units left nationwide!,0,1,0,0,electronics,single_label,scarc_14,1
+Just 1 room remaining at our downtown property for your dates!,0,1,0,0,hotel,single_label,scarc_15,1
+Stock is critically low—only 3 remaining across all stores!,0,1,0,0,furniture,single_label,scarc_16,1
+Only a handful of spots remain in this cohort before enrollment closes.,0,1,0,0,edtech,single_label,scarc_17,1
+Selling fast! 27 shoppers currently have this item inside their carts.,0,1,0,0,ecommerce,single_label,scarc_18,1
+"Final unit remaining—once sold, this listing will disappear!",0,1,0,0,ecommerce,single_label,scarc_19,1
+Very few seats left on this flight; book before the plane fills!,0,1,0,0,travel,single_label,scarc_20,1
+94% claimed! Only tiny quantities remain in our fulfillment center.,0,1,0,0,ecommerce,single_label,scarc_21,1
+Running out fast—only 2 left in medium and zero restock planned!,0,1,0,0,fashion,single_label,scarc_22,1
+Last 3 copies left in stock on our shelves!,0,1,0,0,books,single_label,scarc_23,1
+High demand! Our last 2 units are likely to sell out soon.,0,1,0,0,electronics,single_label,scarc_24,1
+Only 1 pass left for VIP backstage access!,0,1,0,0,ticketing,single_label,scarc_25,1
+Inventory nearly depleted—grab one of the final 4 pieces!,0,1,0,0,home,single_label,scarc_26,1
+31 people checked out with this moisturizer earlier today—low stock!,0,1,0,0,beauty,single_label,scarc_27,1
+Almost completely booked! Just 1 standard king room left!,0,1,0,0,hotel,single_label,scarc_28,1
+Limited stock available—only 2 left before we sell out completely!,0,1,0,0,ecommerce,single_label,scarc_29,1
+Last remaining sofa in charcoal grey; unlikely to return!,0,1,0,0,furniture,single_label,scarc_30,1
+Just 3 bundles left in stock for this season!,0,1,0,0,gaming,single_label,scarc_31,1
+Nearly sold out across all sizes—secure the final unit!,0,1,0,0,fashion,single_label,scarc_32,1
+Only 2 seats remaining at the economy price tier!,0,1,0,0,travel,single_label,scarc_33,1
+Trending right now: 16 users added this gadget in the last 10 minutes.,0,1,0,0,electronics,single_label,scarc_34,1
+Low availability! Fewer than 3 licenses remain at this tier.,0,1,0,0,saas,single_label,scarc_35,1
+Almost out of stock! Only 1 bottle remaining in the current batch.,0,1,0,0,beauty,single_label,scarc_36,1
+Only 5 slots left for personal coaching this quarter!,0,1,0,0,fitness,single_label,scarc_37,1
+Last few tickets left before this concert sells out entirely!,0,1,0,0,ticketing,single_label,scarc_38,1
+Stock alert: only 2 units left—likely to be gone before lunch.,0,1,0,0,ecommerce,single_label,scarc_39,1
+Just 1 table left for dinner seating at 8 PM!,0,1,0,0,food_delivery,single_label,scarc_40,1
+Warning: fewer than 10% of our promotional stock remains!,0,1,0,0,ecommerce,single_label,scarc_41,1
+Extremely low inventory: only 1 remaining in warehouse B.,0,1,0,0,home,single_label,scarc_42,1
+24 shoppers are looking at this laptop right now—almost gone!,0,1,0,0,electronics,single_label,scarc_43,1
+Only 2 rooms left on our site—don't get locked out!,0,1,0,0,hotel,single_label,scarc_44,1
+Nearly depleted! Just 3 gift sets remaining in inventory.,0,1,0,0,beauty,single_label,scarc_45,1
+Fast seller: 15 other customers reserved this coat in the past hour.,0,1,0,0,fashion,single_label,scarc_46,1
+Only 1 unit left—no further shipments expected this year!,0,1,0,0,furniture,single_label,scarc_47,1
+Final 2 spots open in our weekend bootcamp!,0,1,0,0,edtech,single_label,scarc_48,1
+Almost sold out: just 4 left in stock for immediate dispatch!,0,1,0,0,ecommerce,single_label,scarc_49,1
+Selling quickly—only 3 units remaining before backorder notice!,0,1,0,0,electronics,single_label,scarc_50,1
+Just 2 tickets remaining in Row G—nearly gone!,0,1,0,0,ticketing,single_label,scarc_51,1
+Limited quantity remaining: only 1 left in matte black!,0,1,0,0,electronics,single_label,scarc_52,1
+High demand warning: 91% of rooms in this neighborhood are already booked.,0,1,0,0,hotel,single_label,scarc_53,1
+Only 3 boxes left before this limited edition disappears!,0,1,0,0,grocery,single_label,scarc_54,1
+Last chance stock: just 1 pair available in size 10!,0,1,0,0,fashion,single_label,scarc_55,1
+Only 2 left—several buyers have this item waiting in checkout.,0,1,0,0,ecommerce,single_label,scarc_56,1
+Scarce supply alert! Less than 3 remaining on hand.,0,1,0,0,home,single_label,scarc_57,1
+Just 1 flight seat left at this discounted cabin level!,0,1,0,0,travel,single_label,scarc_58,1
+Our final 2 collector editions are about to sell out!,0,1,0,0,gaming,single_label,scarc_59,1
+Low stock! Only 4 remaining—restock date unknown.,0,1,0,0,ecommerce,single_label,scarc_60,1
+Almost gone: 19 viewers are watching this exact item!,0,1,0,0,ecommerce,single_label,scarc_61,1
+Only 1 remaining slot left for priority home installation!,0,1,0,0,telecom,single_label,scarc_62,1
+Running dangerously low on stock—only 2 items left!,0,1,0,0,ecommerce,single_label,scarc_63,1
+Over 95% sold out! Only a tiny handful remain.,0,1,0,0,ticketing,single_label,scarc_64,1
+Just 1 unit remaining in stock—don't miss the last one!,0,1,0,0,electronics,single_label,scarc_65,1
+Nearly out of stock! 38 people bought this serum today.,0,1,0,0,beauty,single_label,scarc_66,1
+Only 2 seats left at our lakeside retreat!,0,1,0,0,hotel,single_label,scarc_67,1
+Stock running dry: final 3 pieces available online.,0,1,0,0,fashion,single_label,scarc_68,1
+Only 1 chair remaining in walnut finish!,0,1,0,0,furniture,single_label,scarc_69,1
+High-demand alert: just 2 bundles remaining in stock!,0,1,0,0,ecommerce,single_label,scarc_70,1
+Almost completely claimed—only 1 remaining unit!,0,1,0,0,electronics,single_label,scarc_71,1
+Last 2 spots remaining for early access membership!,0,1,0,0,saas,single_label,scarc_72,1
+Very low stock: only 3 left before this item goes offline.,0,1,0,0,ecommerce,single_label,scarc_73,1
+Only 1 room left at this hotel for your selected nights!,0,1,0,0,hotel,single_label,scarc_74,1
+Selling out fast—almost zero inventory left!,0,1,0,0,fashion,single_label,scarc_75,1
+Inventory shows only 1 piece remaining on the shelf.,0,1,0,0,home,single_label,scarc_76,1
+Warehouse count: only 2 boxes left in our distribution hub.,0,1,0,0,grocery,single_label,scarc_77,1
+Just 1 pair remaining in your selected shoe size.,0,1,0,0,fashion,single_label,scarc_78,1
+Only 3 units remain available for shipping from our depot.,0,1,0,0,electronics,single_label,scarc_79,1
+Our stock counter indicates only 2 books remaining in hardcover.,0,1,0,0,books,single_label,scarc_80,1
+Additional service charges may apply once you proceed to payment.,0,0,1,0,ecommerce,single_label,cost_01,1
+Extra handling fees will be added at the final checkout step.,0,0,1,0,ecommerce,single_label,cost_02,1
+Taxes and other miscellaneous charges will be disclosed later.,0,0,1,0,ecommerce,single_label,cost_03,1
+A mandatory convenience fee is tacked on after you enter card details.,0,0,1,0,ticketing,single_label,cost_04,1
+"Resort, cleaning, and facility fees are excluded from the advertised nightly rate.",0,0,1,0,hotel,single_label,cost_05,1
+Unexpected processing surcharges apply to all online ticket orders.,0,0,1,0,ticketing,single_label,cost_06,1
+Packaging and fulfillment fees will appear only on the final invoice.,0,0,1,0,ecommerce,single_label,cost_07,1
+"Displayed fare excludes fuel surcharges, seat fees, and airport charges.",0,0,1,0,travel,single_label,cost_08,1
+A small platform fee is calculated after payment authorization.,0,0,1,0,food_delivery,single_label,cost_09,1
+Extra administrative charges may be billed separately upon activation.,0,0,1,0,telecom,single_label,cost_10,1
+Undisclosed delivery surcharges can increase the total before dispatch.,0,0,1,0,grocery,single_label,cost_11,1
+Hidden currency conversion fees apply on international card payments.,0,0,1,0,fintech,single_label,cost_12,1
+Additional regulatory recovery fees are added to every monthly bill.,0,0,1,0,telecom,single_label,cost_13,1
+Booking price does not include mandatory local occupancy charges payable later.,0,0,1,0,hotel,single_label,cost_14,1
+Card processing fees of 3.5% will be added automatically on the next screen.,0,0,1,0,ecommerce,single_label,cost_15,1
+Setup and onboarding fees are billed separately after initial sign-up.,0,0,1,0,saas,single_label,cost_16,1
+A mandatory environmental levy will be revealed during final confirmation.,0,0,1,0,electronics,single_label,cost_17,1
+Quoted total excludes courier surcharges and remote-area handling fees.,0,0,1,0,furniture,single_label,cost_18,1
+Extra billing charges apply if you pay through our online portal.,0,0,1,0,insurance,single_label,cost_19,1
+Order fee and small-basket surcharge will be added right before submission.,0,0,1,0,food_delivery,single_label,cost_20,1
+Additional customs duties and brokerage fees are charged after shipment.,0,0,1,0,ecommerce,single_label,cost_21,1
+Shown price omits mandatory facility and towel fees collected later.,0,0,1,0,fitness,single_label,cost_22,1
+Annual account maintenance charges are added separately after month one.,0,0,1,0,fintech,single_label,cost_23,1
+Extra shipping and insurance fees may show up when you confirm payment.,0,0,1,0,ecommerce,single_label,cost_24,1
+Unlisted venue fees and order processing charges apply to every ticket.,0,0,1,0,ticketing,single_label,cost_25,1
+Final amount may be higher due to additional handling and service costs.,0,0,1,0,ecommerce,single_label,cost_26,1
+Hidden restocking fees apply even on unopened merchandise returns.,0,0,1,0,electronics,single_label,cost_27,1
+Price shown is before mandatory destination and amenity fees.,0,0,1,0,hotel,single_label,cost_28,1
+A surprise activation fee is added to your first monthly statement.,0,0,1,0,telecom,single_label,cost_29,1
+Supplemental delivery charges are appended silently at the payment screen.,0,0,1,0,grocery,single_label,cost_30,1
+"Additional fees, surcharges, and taxes will be calculated at the very end.",0,0,1,0,ecommerce,single_label,cost_31,1
+"Base rent excludes mandatory trash, utility, and administrative fees.",0,0,1,0,hotel,single_label,cost_32,1
+A deferred paper-statement fee may apply without upfront notice.,0,0,1,0,fintech,single_label,cost_33,1
+Extra payment gateway charges are tacked onto the balance at checkout.,0,0,1,0,saas,single_label,cost_34,1
+Mandatory luggage and cabin-bag charges are only added after flight selection.,0,0,1,0,travel,single_label,cost_35,1
+Additional convenience charges apply and will be shown on your receipt.,0,0,1,0,ticketing,single_label,cost_36,1
+Other service fees and special handling charges may apply later.,0,0,1,0,ecommerce,single_label,cost_37,1
+Advertised price excludes $29 in mandatory processing and booking fees.,0,0,1,0,travel,single_label,cost_38,1
+A separate cleaning surcharge is added on top of the nightly quote.,0,0,1,0,hotel,single_label,cost_39,1
+An extra peak-hour delivery surcharge will be disclosed right before payment.,0,0,1,0,food_delivery,single_label,cost_40,1
+Additional installation and hardware fees are omitted from the promo price.,0,0,1,0,telecom,single_label,cost_41,1
+Surprise cancellation and adjustment fees apply after checkout.,0,0,1,0,insurance,single_label,cost_42,1
+Fine print: extra administrative and handling charges will be added later.,0,0,1,0,ecommerce,single_label,cost_43,1
+Total excludes mandatory box-office service charge revealed at step four.,0,0,1,0,ticketing,single_label,cost_44,1
+Extra warehousing fees apply if delivery requires a second attempt.,0,0,1,0,furniture,single_label,cost_45,1
+A hidden renewal surcharge raises your plan rate after the first term.,0,0,1,0,streaming,single_label,cost_46,1
+Additional fuel adjustment fees are added to your final invoice total.,0,0,1,0,travel,single_label,cost_47,1
+Dynamic service charges are appended during checkout without prior breakdown.,0,0,1,0,food_delivery,single_label,cost_48,1
+Unexpected import and handling fees will be billed at delivery.,0,0,1,0,fashion,single_label,cost_49,1
+A separate regulatory fee and admin surcharge are added after checkout.,0,0,1,0,telecom,single_label,cost_50,1
+Quoted rate leaves out mandatory taxes and deferred service charges.,0,0,1,0,hotel,single_label,cost_51,1
+Additional payment handling fees may increase your final bill.,0,0,1,0,ecommerce,single_label,cost_52,1
+A hidden convenience surcharge of $8.50 appears on the review step.,0,0,1,0,ticketing,single_label,cost_53,1
+Extra packaging costs and courier surcharges are disclosed only after address entry.,0,0,1,0,ecommerce,single_label,cost_54,1
+Monthly bill includes undisclosed equipment rental charges.,0,0,1,0,telecom,single_label,cost_55,1
+Mandatory processing fee and tax adjustments will appear later.,0,0,1,0,saas,single_label,cost_56,1
+Hidden surcharge applies when paying with standard debit or credit cards.,0,0,1,0,travel,single_label,cost_57,1
+"Additional tips, taxes, and platform charges will be calculated later.",0,0,1,0,food_delivery,single_label,cost_58,1
+Quoted membership excludes a $49 annual enhancement fee charged later.,0,0,1,0,fitness,single_label,cost_59,1
+Extra fees for handling fragile items are added at the last step.,0,0,1,0,home,single_label,cost_60,1
+Unadvertised administrative fees are deducted from every refund.,0,0,1,0,ecommerce,single_label,cost_61,1
+Displayed subtotal omits mandatory carrier surcharge and extra fees.,0,0,1,0,ecommerce,single_label,cost_62,1
+A deferred billing fee will be tacked onto your invoice automatically.,0,0,1,0,insurance,single_label,cost_63,1
+Additional resort taxes and service fees are disclosed only at check-in.,0,0,1,0,hotel,single_label,cost_64,1
+Extra order charges may apply depending on payment method chosen later.,0,0,1,0,ecommerce,single_label,cost_65,1
+Mandatory transaction fees are hidden behind the final Pay button.,0,0,1,0,fintech,single_label,cost_66,1
+Service and fulfillment fees will be disclosed later in the checkout flow.,0,0,1,0,ecommerce,single_label,cost_67,1
+An unmentioned convenience charge appears once tickets are reserved.,0,0,1,0,ticketing,single_label,cost_68,1
+Extra delivery handling fees apply above the listed product price.,0,0,1,0,furniture,single_label,cost_69,1
+Hidden brokerage charges and duties will be collected after purchase.,0,0,1,0,fashion,single_label,cost_70,1
+A mandatory licensing fee is added on top of the quoted software price.,0,0,1,0,software,single_label,cost_71,1
+Additional priority-handling fees are billed during checkout.,0,0,1,0,ecommerce,single_label,cost_72,1
+Total price excludes hidden booking charges and local surcharges.,0,0,1,0,travel,single_label,cost_73,1
+Extra maintenance and service charges will be billed separately.,0,0,1,0,saas,single_label,cost_74,1
+Processing fees and other charges are only revealed after you submit.,0,0,1,0,ecommerce,single_label,cost_75,1
+Continue with the mandatory subscription to complete your order.,0,0,0,1,ecommerce,single_label,force_01,1
+An add-on membership has been automatically included in your cart.,0,0,0,1,ecommerce,single_label,force_02,1
+Travel protection insurance is pre-selected for every ticket purchase.,0,0,0,1,travel,single_label,force_03,1
+Your extended warranty plan has already been checked and added to your bag.,0,0,0,1,electronics,single_label,force_04,1
+You must enroll in our monthly VIP club to access this checkout.,0,0,0,1,fashion,single_label,force_05,1
+"By clicking continue, you automatically sign up for recurring billing.",0,0,0,1,saas,single_label,force_06,1
+Newsletter marketing emails are pre-checked and mandatory to create an account.,0,0,0,1,ecommerce,single_label,force_07,1
+A $5 charity donation was automatically added to your order total.,0,0,0,1,grocery,single_label,force_08,1
+Priority shipping protection is already selected; opt-out is disabled.,0,0,0,1,ecommerce,single_label,force_09,1
+Free trial automatically converts into a paid annual subscription unless cancelled.,0,0,0,1,streaming,single_label,force_10,1
+Mandatory add-on care package cannot be removed from this booking.,0,0,0,1,hotel,single_label,force_11,1
+We have automatically opted you in to promotional SMS alerts.,0,0,0,1,fashion,single_label,force_12,1
+You must install our companion browser toolbar to claim this download.,0,0,0,1,software,single_label,force_13,1
+Create a mandatory loyalty account before viewing your cart total.,0,0,0,1,ecommerce,single_label,force_14,1
+Extended accidental damage coverage is checked by default on your order.,0,0,0,1,electronics,single_label,force_15,1
+Auto-renewal is enabled by default and requires calling support to disable.,0,0,0,1,fitness,single_label,force_16,1
+A premium support tier has already been selected and bundled into checkout.,0,0,0,1,saas,single_label,force_17,1
+Proceeding requires accepting personalized data sharing with advertising partners.,0,0,0,1,media,single_label,force_18,1
+Ticket refund protection has been pre-selected for your convenience.,0,0,0,1,ticketing,single_label,force_19,1
+A recurring refill subscription is selected automatically unless you dig into settings.,0,0,0,1,beauty,single_label,force_20,1
+Bonus magazine membership is automatically included with your purchase.,0,0,0,1,books,single_label,force_21,1
+You cannot complete this purchase without joining our paid rewards program.,0,0,0,1,ecommerce,single_label,force_22,1
+Mandatory roadside assistance coverage has been added to your policy quote.,0,0,0,1,insurance,single_label,force_23,1
+SMS marketing consent is pre-checked for all new registrations.,0,0,0,1,telecom,single_label,force_24,1
+An optional-sounding protection bundle is already checked and charged.,0,0,0,1,home,single_label,force_25,1
+Switching to paperless mode forcibly enrolls your account in promotional mail.,0,0,0,1,fintech,single_label,force_26,1
+Your cart automatically includes our monthly filter delivery subscription.,0,0,0,1,home,single_label,force_27,1
+You must accept all marketing cookies to keep browsing this store.,0,0,0,1,ecommerce,single_label,force_28,1
+Flight seat insurance has already been ticked inside your booking summary.,0,0,0,1,travel,single_label,force_29,1
+Completing registration automatically activates a paid Pro plan after 7 days.,0,0,0,1,saas,single_label,force_30,1
+A paid gift-wrap upgrade was automatically placed into your shopping bag.,0,0,0,1,ecommerce,single_label,force_31,1
+Mandatory cloud backup add-on is bundled with every phone order.,0,0,0,1,telecom,single_label,force_32,1
+"By ordering now, you agree to join our automatic monthly box club.",0,0,0,1,grocery,single_label,force_33,1
+Device shield plan is pre-selected by default inside your basket.,0,0,0,1,electronics,single_label,force_34,1
+You must share your phone number for promotional calls to unlock checkout.,0,0,0,1,ecommerce,single_label,force_35,1
+Express account upgrade is automatically selected and cannot be unchecked here.,0,0,0,1,software,single_label,force_36,1
+Our annual protection pass is pre-loaded into every furniture checkout.,0,0,0,1,furniture,single_label,force_37,1
+Agreeing to checkout forces automatic subscription enrollment for $14.99 per month.,0,0,0,1,beauty,single_label,force_38,1
+Partner marketing emails are checked automatically when you press submit.,0,0,0,1,ticketing,single_label,force_39,1
+Mandatory coaching add-on is included in your course enrollment cart.,0,0,0,1,edtech,single_label,force_40,1
+A paid expedited-handling option has already been selected for you.,0,0,0,1,ecommerce,single_label,force_41,1
+Auto-pay and recurring membership are turned on without asking for consent.,0,0,0,1,fitness,single_label,force_42,1
+Pre-ticked box adds extended insurance protection to every rental reservation.,0,0,0,1,travel,single_label,force_43,1
+You must opt in to daily deal notifications to download the coupon.,0,0,0,1,food_delivery,single_label,force_44,1
+An add-on maintenance plan is automatically bundled with your appliance order.,0,0,0,1,home,single_label,force_45,1
+Membership auto-enrolls automatically into a $29/month tier unless canceled early.,0,0,0,1,streaming,single_label,force_46,1
+Mandatory warranty extension has already been placed into your subtotal.,0,0,0,1,electronics,single_label,force_47,1
+Checking out automatically subscribes you to our recurring vitamin refills.,0,0,0,1,beauty,single_label,force_48,1
+You are required to subscribe to partner offers to keep this discount.,0,0,0,1,ecommerce,single_label,force_49,1
+Premium care membership is ticked automatically during checkout.,0,0,0,1,fashion,single_label,force_50,1
+Submitting your email automatically signs you up for third-party newsletters.,0,0,0,1,media,single_label,force_51,1
+An identity monitoring add-on is pre-selected on your loan application.,0,0,0,1,fintech,single_label,force_52,1
+Mandatory bundle upgrade is locked into your cart with no decline button.,0,0,0,1,gaming,single_label,force_53,1
+Your order includes an automatically selected concierge protection plan.,0,0,0,1,hotel,single_label,force_54,1
+Continuously opt in to tracking cookies or access to your account is blocked.,0,0,0,1,saas,single_label,force_55,1
+A paid screen-guard insurance plan is pre-checked for all mobile buyers.,0,0,0,1,electronics,single_label,force_56,1
+Click Proceed to accept the mandatory recurring annual membership.,0,0,0,1,fitness,single_label,force_57,1
+We automatically enrolled your address in our weekly catalog subscription.,0,0,0,1,furniture,single_label,force_58,1
+Forced add-on coverage is automatically added to every concert ticket.,0,0,0,1,ticketing,single_label,force_59,1
+Mandatory VIP delivery pass is already included in your basket.,0,0,0,1,grocery,single_label,force_60,1
+Accepting terms automatically turns on recurring billing every 30 days.,0,0,0,1,saas,single_label,force_61,1
+Pre-checked consent enrolls you in automated marketing texts and emails.,0,0,0,1,ecommerce,single_label,force_62,1
+A complimentary-looking trial automatically bills your card each month.,0,0,0,1,streaming,single_label,force_63,1
+Account protection bundle is automatically selected when you proceed.,0,0,0,1,fintech,single_label,force_64,1
+Your order forces inclusion of our annual replacement membership.,0,0,0,1,home,single_label,force_65,1
+You cannot decline the automatically included setup service pack.,0,0,0,1,software,single_label,force_66,1
+Auto-selected add-on protection is bundled directly into your checkout.,0,0,0,1,ecommerce,single_label,force_67,1
+Enrolling in the free sample requires accepting a recurring monthly subscription.,0,0,0,1,beauty,single_label,force_68,1
+Marketing consent is mandatory and already checked to finalize registration.,0,0,0,1,travel,single_label,force_69,1
+A paid priority-support subscription is automatically attached to your cart.,0,0,0,1,telecom,single_label,force_70,1
+Continuing binds you to an automatically renewing premium membership.,0,0,0,1,insurance,single_label,force_71,1
+Extra warranty coverage is automatically ticked and added to your purchase.,0,0,0,1,electronics,single_label,force_72,1
+Mandatory newsletter subscription is required to redeem your gift voucher.,0,0,0,1,ecommerce,single_label,force_73,1
+Our annual shipping club is pre-selected by default on every order.,0,0,0,1,ecommerce,single_label,force_74,1
+You must enable automatic renewal to unlock the checkout button.,0,0,0,1,saas,single_label,force_75,1
+Hurry! Only 2 units left and this flash sale expires in 5 minutes!,1,1,0,0,ecommerce,multi_label,ml_us_01,1
+Act now—just 1 room remaining before this deal vanishes at midnight!,1,1,0,0,hotel,multi_label,ml_us_02,1
+Time is running out! Only 3 tickets left before the concert sells out!,1,1,0,0,ticketing,multi_label,ml_us_03,1
+Last chance! Almost sold out and countdown ends in 03:45!,1,1,0,0,fashion,multi_label,ml_us_04,1
+Order in the next 10 minutes—only 2 seats remaining at this fare!,1,1,0,0,travel,multi_label,ml_us_05,1
+Selling out fast! Grab the final item before the timer reaches zero!,1,1,0,0,electronics,multi_label,ml_us_06,1
+Just 1 unit left in stock and your cart discount expires in 4 minutes!,1,1,0,0,ecommerce,multi_label,ml_us_07,1
+Quick! 18 shoppers are viewing our last remaining sofa—offer ends tonight!,1,1,0,0,furniture,multi_label,ml_us_08,1
+Don't wait! Fewer than 3 spots remain and enrollment closes in an hour!,1,1,0,0,edtech,multi_label,ml_us_09,1
+Final minutes left to claim 1 of the last 2 collector bundles!,1,1,0,0,gaming,multi_label,ml_us_10,1
+Limited stock almost gone—checkout within 2 minutes or lose it!,1,1,0,0,ecommerce,multi_label,ml_us_11,1
+Only 4 left in warehouse! Flash markdown terminates at 11:59 PM!,1,1,0,0,home,multi_label,ml_us_12,1
+Rush! Just 1 bottle remaining and this exclusive coupon dies in 6 minutes!,1,1,0,0,beauty,multi_label,ml_us_13,1
+Almost completely booked—2 rooms left and this rate expires shortly!,1,1,0,0,hotel,multi_label,ml_us_14,1
+Only 2 passes remain and the countdown expires in 90 seconds!,1,1,0,0,ticketing,multi_label,ml_us_15,1
+Move fast—92% claimed and our secret deal ends in 8 minutes!,1,1,0,0,ecommerce,multi_label,ml_us_16,1
+Last chance to secure the final remaining laptop before midnight!,1,1,0,0,electronics,multi_label,ml_us_17,1
+Just 3 left in stock—act right now before the sale shuts down!,1,1,0,0,fashion,multi_label,ml_us_18,1
+Buy within 5 minutes to lock in your spot—extra service fees apply later.,1,0,1,0,ticketing,multi_label,ml_uh_01,1
+"Hurry, deal expires tonight! Additional handling charges added at checkout.",1,0,1,0,ecommerce,multi_label,ml_uh_02,1
+Last chance before midnight! Displayed rate excludes resort and cleaning fees.,1,0,1,0,hotel,multi_label,ml_uh_03,1
+Act now—3 minutes left to book; taxes and airport surcharges disclosed later.,1,0,1,0,travel,multi_label,ml_uh_04,1
+Flash offer ends in 04:20! Extra processing fees will appear on the final screen.,1,0,1,0,ecommerce,multi_label,ml_uh_05,1
+Quickly finish your order in 6 minutes—mandatory platform fee added later.,1,0,1,0,food_delivery,multi_label,ml_uh_06,1
+Only 10 minutes remaining to save; extra billing surcharges apply separately.,1,0,1,0,telecom,multi_label,ml_uh_07,1
+Don't miss this expiring deal! Packaging and courier charges calculated later.,1,0,1,0,ecommerce,multi_label,ml_uh_08,1
+Countdown ends soon—hidden convenience fee will be added after card entry.,1,0,1,0,ticketing,multi_label,ml_uh_09,1
+Checkout immediately before timer hits zero; extra admin fees apply!,1,0,1,0,insurance,multi_label,ml_uh_10,1
+Final hours for this rate! Quoted price omits mandatory fuel charges.,1,0,1,0,travel,multi_label,ml_uh_11,1
+Grab this flash deal right now; extra handling fee added on next step.,1,0,1,0,furniture,multi_label,ml_uh_12,1
+Hurry! Expires in 4 minutes—continue with the mandatory VIP subscription!,1,0,0,1,ecommerce,multi_label,ml_uf_01,1
+Last chance to claim your offer before midnight; add-on membership is pre-selected.,1,0,0,1,saas,multi_label,ml_uf_02,1
+Only 5 minutes left! Extended protection is automatically included in your cart.,1,0,0,1,electronics,multi_label,ml_uf_03,1
+Act now before the timer hits zero—auto-renewal is enabled by default.,1,0,0,1,streaming,multi_label,ml_uf_04,1
+Flash sale vanishes in 3 minutes! Travel insurance is already checked for you.,1,0,0,1,travel,multi_label,ml_uf_05,1
+Quickly check out in 02:50; recurring refill plan is automatically selected!,1,0,0,1,beauty,multi_label,ml_uf_06,1
+"Final warning, offer ends tonight! Mandatory newsletter opt-in is required.",1,0,0,1,fashion,multi_label,ml_uf_07,1
+Time is running out! Device shield add-on is pre-ticked in your basket.,1,0,0,1,electronics,multi_label,ml_uf_08,1
+Claim this deal in 6 minutes; membership converts to paid billing automatically.,1,0,0,1,fitness,multi_label,ml_uf_09,1
+Rush checkout before it expires—charity donation is already added to your total.,1,0,0,1,grocery,multi_label,ml_uf_10,1
+"Don't delay, 90 seconds left! You must accept recurring membership to continue.",1,0,0,1,ecommerce,multi_label,ml_uf_11,1
+Offer ends soon! Priority support subscription is automatically bundled.,1,0,0,1,software,multi_label,ml_uf_12,1
+Only 1 ticket remaining! Extra convenience charges will be added at checkout.,0,1,1,0,ticketing,multi_label,ml_sh_01,1
+Almost sold out—last 2 rooms left; resort fees disclosed later.,0,1,1,0,hotel,multi_label,ml_sh_02,1
+Just 1 left in stock! Additional handling and packaging fees apply at payment.,0,1,1,0,ecommerce,multi_label,ml_sh_03,1
+Low availability: 3 seats left; baggage and fuel surcharges excluded from fare.,0,1,1,0,travel,multi_label,ml_sh_04,1
+Only 2 units remaining; unexpected customs duties will be billed later.,0,1,1,0,fashion,multi_label,ml_sh_05,1
+Selling fast with 1 item left! Mandatory processing fee added on next step.,0,1,1,0,electronics,multi_label,ml_sh_06,1
+Limited stock of 2 boxes left; extra delivery surcharge revealed at checkout.,0,1,1,0,grocery,multi_label,ml_sh_07,1
+Final 2 passes available—box-office service fees calculated at payment.,0,1,1,0,ticketing,multi_label,ml_sh_08,1
+High demand: only 1 chair remaining; extra freight charges disclosed later.,0,1,1,0,furniture,multi_label,ml_sh_09,1
+Almost gone with 3 licenses left! Mandatory onboarding fee billed separately.,0,1,1,0,saas,multi_label,ml_sh_10,1
+Only 1 item left in stock! Extended warranty is automatically selected.,0,1,0,1,electronics,multi_label,ml_sf_01,1
+Just 2 seats remaining—travel protection is pre-checked for your booking.,0,1,0,1,travel,multi_label,ml_sf_02,1
+Almost sold out! You must join our paid club to buy the final unit.,0,1,0,1,fashion,multi_label,ml_sf_03,1
+Only 1 room left! Mandatory care package add-on cannot be removed.,0,1,0,1,hotel,multi_label,ml_sf_04,1
+Low stock warning: 2 left; monthly refill subscription is automatically included.,0,1,0,1,beauty,multi_label,ml_sf_05,1
+Nearly gone—3 units remain and gift protection plan is already ticked.,0,1,0,1,ecommerce,multi_label,ml_sf_06,1
+Final 2 tickets available! Refund protection is pre-selected in your cart.,0,1,0,1,ticketing,multi_label,ml_sf_07,1
+Only 1 spot remaining in our studio; auto-renewal is turned on by default.,0,1,0,1,fitness,multi_label,ml_sf_08,1
+High demand: 2 units left and mandatory newsletter opt-in is pre-checked.,0,1,0,1,ecommerce,multi_label,ml_sf_09,1
+Just 1 sofa left! Annual replacement membership is automatically added.,0,1,0,1,furniture,multi_label,ml_sf_10,1
+Additional service fees apply later and VIP membership is automatically included.,0,0,1,1,ecommerce,multi_label,ml_hf_01,1
+Mandatory protection plan is pre-selected and extra handling fees are added later.,0,0,1,1,electronics,multi_label,ml_hf_02,1
+Auto-renewing subscription is pre-checked; additional admin fees billed separately.,0,0,1,1,saas,multi_label,ml_hf_03,1
+Extra booking surcharges disclosed at payment with travel insurance pre-ticked.,0,0,1,1,travel,multi_label,ml_hf_04,1
+A convenience fee appears at checkout and ticket protection is already selected.,0,0,1,1,ticketing,multi_label,ml_hf_05,1
+Proceed with the mandatory subscription; taxes and processing charges revealed later.,0,0,1,1,streaming,multi_label,ml_hf_06,1
+Add-on membership is automatically bundled and carries extra monthly maintenance fees.,0,0,1,1,fitness,multi_label,ml_hf_07,1
+Extended warranty is checked by default; separate activation charges apply.,0,0,1,1,telecom,multi_label,ml_hf_08,1
+Resort fees excluded from nightly price and priority care package is pre-selected.,0,0,1,1,hotel,multi_label,ml_hf_09,1
+Hidden platform surcharge will be added and recurring refills are automatically opted in.,0,0,1,1,beauty,multi_label,ml_hf_10,1
+Extra delivery fee added at checkout while paid VIP pass stays pre-checked.,0,0,1,1,grocery,multi_label,ml_hf_11,1
+Mandatory insurance add-on included; extra billing charges apply every month.,0,0,1,1,insurance,multi_label,ml_hf_12,1
+Hurry! Only 1 left and deal ends in 2 minutes—extra handling fee applies later.,1,1,1,0,ecommerce,multi_label,ml_ush_01,1
+Only 2 rooms remaining before midnight! Resort charges excluded and insurance pre-checked.,1,1,1,1,hotel,multi_label,ml_all_01,1
+Last chance—just 1 item left; warranty is automatically selected for your cart!,1,1,0,1,electronics,multi_label,ml_usf_01,1
+"Act now, expires in 5 minutes! Extra fees added later and membership pre-selected.",1,0,1,1,ecommerce,multi_label,ml_uhf_01,1
+"Almost sold out, only 2 tickets left; convenience fee added and protection ticked.",0,1,1,1,ticketing,multi_label,ml_shf_01,1
+Final 3 minutes! Just 1 seat left; hidden airport surcharge and insurance pre-added.,1,1,1,1,travel,multi_label,ml_all_02,1
+Flash countdown ending—only 2 left! Recurring subscription included automatically.,1,1,0,1,beauty,multi_label,ml_usf_02,1
+Only 1 pass left! Checkout in 4 minutes; extra processing fees disclosed later.,1,1,1,0,ticketing,multi_label,ml_ush_02,1

@@ -1,0 +1,9 @@
+# IntentShield AI/NLP Text Detection Module dependencies
+# Tested with Python 3.13 (compatible with Python 3.10+)
+numpy>=1.26.0
+pandas>=2.1.0
+scikit-learn>=1.4.0
+nltk>=3.8.1
+joblib>=1.3.0
+flask>=3.0.0
+pytest>=8.0.0

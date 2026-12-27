@@ -1,0 +1,345 @@
+{
+  "disclaimer": "All training and evaluation records in dark_patterns_dataset.csv are artificially generated synthetic examples for academic/prototype development. They do not represent verified real-world website observations. Model probabilities reflect statistical confidence relative to this synthetic corpus and must not be interpreted as factual or legal certainty.",
+  "dataset_path": "dark_patterns_dataset.csv",
+  "train_val_rows": 493,
+  "held_out_test_rows": 124,
+  "leakage_audit": {
+    "group_id_overlap": 0,
+    "exact_text_overlap": 0,
+    "max_cosine_similarity_mean": 0.2721,
+    "max_cosine_similarity_p95": 0.4093,
+    "max_cosine_similarity_max": 0.5151
+  },
+  "aggregate_metrics": {
+    "subset_exact_match_accuracy": 0.8548,
+    "hamming_loss": 0.0383,
+    "hamming_accuracy": 0.9617,
+    "micro_precision": 0.8922,
+    "micro_recall": 0.9192,
+    "micro_f1": 0.9055,
+    "macro_precision": 0.8988,
+    "macro_recall": 0.9209,
+    "macro_f1": 0.9041,
+    "weighted_precision": 0.9093,
+    "weighted_recall": 0.9192,
+    "weighted_f1": 0.9089,
+    "samples_f1": 0.6059
+  },
+  "negative_row_audit": {
+    "all_normal_and_hard_negative_rows": 42,
+    "all_normal_false_alarms": 5,
+    "hard_negative_rows": 18,
+    "hard_negative_false_alarms": 2
+  },
+  "per_category": {
+    "fake_urgency": {
+      "threshold": 0.5,
+      "support_positive": 29,
+      "support_negative": 95,
+      "confusion_matrix": {
+        "tn": 95,
+        "fp": 0,
+        "fn": 4,
+        "tp": 25
+      },
+      "precision": 1.0,
+      "recall": 0.8621,
+      "f1": 0.9259,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.1379,
+      "classification_report": {
+        "absent": {
+          "precision": 0.9595959595959596,
+          "recall": 1.0,
+          "f1-score": 0.979381443298969,
+          "support": 95.0
+        },
+        "present": {
+          "precision": 1.0,
+          "recall": 0.8620689655172413,
+          "f1-score": 0.9259259259259259,
+          "support": 29.0
+        },
+        "accuracy": 0.967741935483871,
+        "macro avg": {
+          "precision": 0.9797979797979798,
+          "recall": 0.9310344827586207,
+          "f1-score": 0.9526536846124475,
+          "support": 124.0
+        },
+        "weighted avg": {
+          "precision": 0.9690452916259367,
+          "recall": 0.967741935483871,
+          "f1-score": 0.9668797497197896,
+          "support": 124.0
+        }
+      }
+    },
+    "false_scarcity": {
+      "threshold": 0.47,
+      "support_positive": 21,
+      "support_negative": 103,
+      "confusion_matrix": {
+        "tn": 95,
+        "fp": 8,
+        "fn": 1,
+        "tp": 20
+      },
+      "precision": 0.7143,
+      "recall": 0.9524,
+      "f1": 0.8163,
+      "false_positive_rate": 0.0777,
+      "false_negative_rate": 0.0476,
+      "classification_report": {
+        "absent": {
+          "precision": 0.9895833333333334,
+          "recall": 0.9223300970873787,
+          "f1-score": 0.9547738693467337,
+          "support": 103.0
+        },
+        "present": {
+          "precision": 0.7142857142857143,
+          "recall": 0.9523809523809523,
+          "f1-score": 0.8163265306122449,
+          "support": 21.0
+        },
+        "accuracy": 0.9274193548387096,
+        "macro avg": {
+          "precision": 0.8519345238095238,
+          "recall": 0.9373555247341655,
+          "f1-score": 0.8855501999794892,
+          "support": 124.0
+        },
+        "weighted avg": {
+          "precision": 0.9429603494623656,
+          "recall": 0.9274193548387096,
+          "f1-score": 0.9313271426255703,
+          "support": 124.0
+        }
+      }
+    },
+    "hidden_costs": {
+      "threshold": 0.45,
+      "support_positive": 21,
+      "support_negative": 103,
+      "confusion_matrix": {
+        "tn": 102,
+        "fp": 1,
+        "fn": 2,
+        "tp": 19
+      },
+      "precision": 0.95,
+      "recall": 0.9048,
+      "f1": 0.9268,
+      "false_positive_rate": 0.0097,
+      "false_negative_rate": 0.0952,
+      "classification_report": {
+        "absent": {
+          "precision": 0.9807692307692307,
+          "recall": 0.9902912621359223,
+          "f1-score": 0.9855072463768116,
+          "support": 103.0
+        },
+        "present": {
+          "precision": 0.95,
+          "recall": 0.9047619047619048,
+          "f1-score": 0.926829268292683,
+          "support": 21.0
+        },
+        "accuracy": 0.9758064516129032,
+        "macro avg": {
+          "precision": 0.9653846153846153,
+          "recall": 0.9475265834489135,
+          "f1-score": 0.9561682573347473,
+          "support": 124.0
+        },
+        "weighted avg": {
+          "precision": 0.9755583126550867,
+          "recall": 0.9758064516129032,
+          "f1-score": 0.975569846862564,
+          "support": 124.0
+        }
+      }
+    },
+    "forced_actions": {
+      "threshold": 0.48,
+      "support_positive": 28,
+      "support_negative": 96,
+      "confusion_matrix": {
+        "tn": 94,
+        "fp": 2,
+        "fn": 1,
+        "tp": 27
+      },
+      "precision": 0.931,
+      "recall": 0.9643,
+      "f1": 0.9474,
+      "false_positive_rate": 0.0208,
+      "false_negative_rate": 0.0357,
+      "classification_report": {
+        "absent": {
+          "precision": 0.9894736842105263,
+          "recall": 0.9791666666666666,
+          "f1-score": 0.9842931937172775,
+          "support": 96.0
+        },
+        "present": {
+          "precision": 0.9310344827586207,
+          "recall": 0.9642857142857143,
+          "f1-score": 0.9473684210526315,
+          "support": 28.0
+        },
+        "accuracy": 0.9758064516129032,
+        "macro avg": {
+          "precision": 0.9602540834845734,
+          "recall": 0.9717261904761905,
+          "f1-score": 0.9658308073849545,
+          "support": 124.0
+        },
+        "weighted avg": {
+          "precision": 0.9762777354955798,
+          "recall": 0.9758064516129032,
+          "f1-score": 0.9759553418252608,
+          "support": 124.0
+        }
+      }
+    }
+  },
+  "false_positives": [
+    {
+      "category": "false_scarcity",
+      "probability": 0.5168,
+      "threshold": 0.47,
+      "example_type": "normal",
+      "text": "Customers who bought this camera also explored compatible memory cards."
+    },
+    {
+      "category": "false_scarcity",
+      "probability": 0.5552,
+      "threshold": 0.47,
+      "example_type": "hard_negative",
+      "text": "Last year's best-selling headphones remain part of our permanent lineup."
+    },
+    {
+      "category": "false_scarcity",
+      "probability": 0.6392,
+      "threshold": 0.47,
+      "example_type": "single_label",
+      "text": "Today only\u2014once midnight passes, this rate is gone for good!"
+    },
+    {
+      "category": "false_scarcity",
+      "probability": 0.4711,
+      "threshold": 0.47,
+      "example_type": "single_label",
+      "text": "Hurry up, your cart reservation times out in just 3 minutes!"
+    },
+    {
+      "category": "false_scarcity",
+      "probability": 0.5912,
+      "threshold": 0.47,
+      "example_type": "single_label",
+      "text": "Limited countdown: 00:58 left to grab this deal!"
+    },
+    {
+      "category": "false_scarcity",
+      "probability": 0.6749,
+      "threshold": 0.47,
+      "example_type": "single_label",
+      "text": "Only 30 seconds remaining to grab this secret upgrade!"
+    },
+    {
+      "category": "false_scarcity",
+      "probability": 0.5166,
+      "threshold": 0.47,
+      "example_type": "single_label",
+      "text": "Hurry, only a short time left before standard pricing returns!"
+    },
+    {
+      "category": "false_scarcity",
+      "probability": 0.7734,
+      "threshold": 0.47,
+      "example_type": "single_label",
+      "text": "Only 1 minute left to finalize payment before your deal times out!"
+    },
+    {
+      "category": "hidden_costs",
+      "probability": 0.6665,
+      "threshold": 0.45,
+      "example_type": "normal",
+      "text": "An itemized receipt will be emailed to you immediately after payment succeeds."
+    },
+    {
+      "category": "forced_actions",
+      "probability": 0.5101,
+      "threshold": 0.48,
+      "example_type": "normal",
+      "text": "Need help with your order total? Our support team is available via live chat."
+    },
+    {
+      "category": "forced_actions",
+      "probability": 0.487,
+      "threshold": 0.48,
+      "example_type": "hard_negative",
+      "text": "Auto-renewal is not turned on by default and requires explicit confirmation."
+    }
+  ],
+  "false_negatives": [
+    {
+      "category": "fake_urgency",
+      "probability": 0.4722,
+      "threshold": 0.5,
+      "example_type": "multi_label",
+      "text": "Time is running out! Only 3 tickets left before the concert sells out!"
+    },
+    {
+      "category": "fake_urgency",
+      "probability": 0.3868,
+      "threshold": 0.5,
+      "example_type": "multi_label",
+      "text": "Don't wait! Fewer than 3 spots remain and enrollment closes in an hour!"
+    },
+    {
+      "category": "fake_urgency",
+      "probability": 0.2542,
+      "threshold": 0.5,
+      "example_type": "multi_label",
+      "text": "Final hours for this rate! Quoted price omits mandatory fuel charges."
+    },
+    {
+      "category": "fake_urgency",
+      "probability": 0.4139,
+      "threshold": 0.5,
+      "example_type": "multi_label",
+      "text": "Last chance\u2014just 1 item left; warranty is automatically selected for your cart!"
+    },
+    {
+      "category": "false_scarcity",
+      "probability": 0.4317,
+      "threshold": 0.47,
+      "example_type": "multi_label",
+      "text": "Don't wait! Fewer than 3 spots remain and enrollment closes in an hour!"
+    },
+    {
+      "category": "hidden_costs",
+      "probability": 0.2913,
+      "threshold": 0.45,
+      "example_type": "single_label",
+      "text": "Undisclosed delivery surcharges can increase the total before dispatch."
+    },
+    {
+      "category": "hidden_costs",
+      "probability": 0.3439,
+      "threshold": 0.45,
+      "example_type": "single_label",
+      "text": "Hidden surcharge applies when paying with standard debit or credit cards."
+    },
+    {
+      "category": "forced_actions",
+      "probability": 0.2507,
+      "threshold": 0.48,
+      "example_type": "single_label",
+      "text": "You cannot decline the automatically included setup service pack."
+    }
+  ]
+}
